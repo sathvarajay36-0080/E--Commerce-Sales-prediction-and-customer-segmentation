@@ -133,8 +133,7 @@ Possible improvements include:
 ---
 
 ## Author
-
-Yash Soni
+Sathvara Jay
 
 Computer Science Engineering Student
 
